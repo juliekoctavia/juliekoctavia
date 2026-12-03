@@ -34,8 +34,8 @@
 
 ★ my social battery fluctuates, just because i dont talk much sometimes doesnt mean i dont want company   
 
-☆ i dont have many friends so i may be a bit awkward to talk to
+☆ into a LOOTT of fandoms 
 
-★ i have autism, so try to not be a dry texter when talking to me. makes it easier to tell tone 
+★ i am THE geto glazer,, also i do ship GoGe idrc about the discourse with the top/bottom shit but dont get snippy at me for what i prefer  
 
 ☆ i love matching.. if any of my friends ever wanna match pls ask...
