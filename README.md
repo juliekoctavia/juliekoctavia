@@ -1,4 +1,4 @@
-<img src="https://64.media.tumblr.com/da270022fa89e5431135805dc95c84b7/8bdb76a0c211677c-db/s500x750/2c3e553ee4b3647d62b21870ed90a0fa438a7099.pnj" width="400" align="left">
+<img src="https://i.pinimg.com/736x/79/62/9b/79629bbd47f6a5619472b2315a7cf3b4.jpg" width="400" align="left">
 
  ☆ **i have no real dni since i just wont int with you if i dont wanna but if you willingly call yourself "problematic" pls dont talk to me**
 
@@ -22,7 +22,7 @@
 <br clear="center" />
 <br />
 
- <img src="https://64.media.tumblr.com/ff89108c11ac18aa5b19ad503e5eb9d3/8bdb76a0c211677c-36/s500x750/b4ed38b35328b18c780e33f884d16a748e986a1b.pnj" width="400" align="right">
+ <img src="https://i.pinimg.com/736x/1e/f8/7d/1ef87dd2820309d14eebc915aa0bb862.jpg" width="400" align="right">
 
 ★ i am **terrible with social cues**, so please if i ever say or do anything you are uncomfortable with,, tell me directly or we'll both be in an uncomfortable spot.
 
