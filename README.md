@@ -1,3 +1,23 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/906c0484-93cf-402a-af45-d0f021d2c602" width="150" alt="My Name" />
+</p>
+
+
+
+<div align="center">
+
+<br clear="both"/>
+
+<div align="center">
+ 
+ ![](https://komarev.com/ghpvc/?username=juliekoctaviva)
+ 
+ <img src="https://adriansblinkiecollection.neocities.org/e48.gif" height="20" alt="Blinkie 1" />
+ 
+</p>
+
+<br clear="both"/>
+
 <img src="https://i.pinimg.com/736x/79/62/9b/79629bbd47f6a5619472b2315a7cf3b4.jpg" width="400" align="left">
 
  ☆ **i have no real dni since i just wont int with you if i dont wanna but if you willingly call yourself "problematic" pls dont talk to me**
