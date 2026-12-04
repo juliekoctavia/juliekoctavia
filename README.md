@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/906c0484-93cf-402a-af45-d0f021d2c602" width="150" alt="My Name" />
-</p>
-
 
 
 <div align="center">
