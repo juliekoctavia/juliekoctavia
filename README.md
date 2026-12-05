@@ -50,7 +50,7 @@
 
 ★ my social battery fluctuates, just because i dont talk much sometimes doesnt mean i dont want company   
 
-☆ into a LOOTT of fandoms 
+☆ i play a concerning amount of fortnite. 
 
 ★ i am THE geto glazer,, also i do ship GoGe idrc about the discourse with the top/bottom shit but dont get snippy at me for what i prefer  
 
