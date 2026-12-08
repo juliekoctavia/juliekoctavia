@@ -52,6 +52,6 @@
 
 ☆ i play a concerning amount of fortnite. 
 
-★ i am THE geto glazer,, also i do ship GoGe idrc about the discourse with the top/bottom shit but dont get snippy at me for what i prefer  
+★ i am THE geto glazer,, also i do ship GoGe/StSg idrc about the discourse with the top/bottom shit but dont get snippy at me for what i prefer  
 
 ☆ i love matching.. if any of my friends ever wanna match pls ask...
