@@ -7,6 +7,8 @@
 <div align="center">
  
  ![](https://komarev.com/ghpvc/?username=juliekoctaviva)
+
+ [decorate my tree!](https://colormytree.me/2026/01M9C95A8VEX9TJY7FWMWQN5RH)
  
  <img src="https://adriansblinkiecollection.neocities.org/e48.gif" height="20" alt="Blinkie 1" />
  
