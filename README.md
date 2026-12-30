@@ -8,6 +8,7 @@
  
  ![](https://komarev.com/ghpvc/?username=juliekoctaviva)
 
+[pronoun page](https://en.pronouns.page/@braintherapi)  [atabook](https://braintherapi.atabook.org)  [backlogged](https://backloggd.com/u/braintherapi/)
  
  <img src="https://adriansblinkiecollection.neocities.org/e48.gif" height="20" alt="Blinkie 1" />
  
