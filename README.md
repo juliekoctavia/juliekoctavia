@@ -46,7 +46,7 @@
 
 ☆ i am almost always sitting at spawn
 
-★ w2int **always**, im afk half the time 
+★ w2int **always**, i have pt on my 2nd monitor so im not always paying attention
 
 ☆ 100% okay with inspo taken from my skins 
 
